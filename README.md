@@ -86,12 +86,6 @@ Building practical software, cybersecurity tools, and automation projects.
 
 ---
 
-## 📊 GitHub Stats
-
-<!-- GitHub Readme Stats -->
-
----
-
 ## ☕ Support My Work
 
 If you enjoy my projects or they've helped you, consider supporting my work.
