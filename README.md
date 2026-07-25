@@ -22,8 +22,7 @@ Building practical software, cybersecurity tools, and automation projects.
 ## 🌐 Connect With Me
 
 - 🌍 Website: **https://moemensalem.info/**
-- 💼 LinkedIn: *(add your profile)*
-- 📧 Email: *(your email)*
+- 💼 LinkedIn: **https://www.linkedin.com/in/moemensalem/**
 - 💻 GitHub: You're already here 😄
 
 ---
@@ -103,5 +102,3 @@ If you enjoy my projects or they've helped you, consider supporting my work.
 
 🌍 Visit my website:
 https://moemensalem.info/
-
-Every bit of support is appreciated!
