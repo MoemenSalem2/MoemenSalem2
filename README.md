@@ -29,6 +29,7 @@ Building practical software, cybersecurity tools, and automation projects.
 
 ## 🚀 Featured Projects
 
+- 🔑 [TouchVault-ESP32](https://github.com/MoemenSalem2/TouchVault-ESP32): Standalone ESP32-U BLE HID unlocker, proximity auto-locker, and AES-256-GCM capacitive-touch macro vault.
 - 🎫 University Queue Management System
 - 📡 RFID Attendance Management System
 - 📱 Mission Control OS *(coming soon)*
@@ -40,12 +41,18 @@ Building practical software, cybersecurity tools, and automation projects.
 
 ### Languages
 
+- C
 - Python
 - JavaScript
 - TypeScript
 - PHP
 - Java
 - SQL
+
+### Embedded
+
+- ESP-IDF
+- BLE
 
 ### Backend
 
