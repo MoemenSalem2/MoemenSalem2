@@ -1,105 +1,83 @@
-<h1 align="center">Hi 👋, I'm Moemen Salem</h1>
-<h3 align="center">
-Computer Engineering & AI Student | Cybersecurity Enthusiast | Software Developer
-</h3>
+<h1>Moemen Salem</h1>
 
-<p align="center">
-Building practical software, cybersecurity tools, and automation projects.
+<p><strong>Computer Engineering &amp; AI Student</strong> &middot; Poland &middot; <em>Engineer with a Hacker Mindset</em></p>
+
+<p>
+  <a href="https://moemensalem.info/">Website</a> &middot;
+  <a href="https://moemen.rf.gd/blog.php">Blog</a> &middot;
+  <a href="https://www.linkedin.com/in/moemensalem/">LinkedIn</a> &middot;
+  <a href="https://moemensalem2.github.io/TouchVault-ESP32/web/flasher/">TouchVault Web Flasher</a>
 </p>
 
----
+<p>I build standalone embedded security tools, offline browser hardware consoles, and lightweight self-hosted utilities with reproducible tests and zero cloud dependencies.</p>
 
-## 👨‍💻 About Me
+<h2>Shipped Projects</h2>
 
-- 🎓 Computer Engineering & Artificial Intelligence student
-- 🔐 Passionate about Cybersecurity, Networking, and Software Engineering
-- 💻 Full Stack & Backend Developer
-- 🚀 Building real-world projects that solve practical problems
-- 🌍 Based in Poland
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">What It Solves</th>
+      <th align="left">Live Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/MoemenSalem2/TouchVault-ESP32">TouchVault-ESP32</a></strong><br><code>v1.0.0</code> &middot; <code>C11</code> &middot; <code>WebSerial</code></td>
+      <td>Turns a bare ESP32-U into a standalone BLE HID unlocker, phone-proximity auto-locker (Android/iOS IRK bonding + U.FL desk-range tuning), and software AES-256-GCM capacitive-touch macro vault.</td>
+      <td>
+        <a href="https://github.com/MoemenSalem2/TouchVault-ESP32/releases/tag/v1.0.0">Release v1.0.0</a><br>
+        <a href="https://moemensalem2.github.io/TouchVault-ESP32/web/flasher/">Web Flasher</a><br>
+        <a href="https://moemensalem2.github.io/TouchVault-ESP32/web/configurator/">Configurator</a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/MoemenSalem2/php-file-manager">php-file-manager</a></strong><br><code>PHP</code> &middot; <code>MIT</code></td>
+      <td>Single-file directory and archive manager built for constrained shared hosting environments with zero database or Composer dependencies.</td>
+      <td>
+        <a href="https://github.com/MoemenSalem2/php-file-manager">Repository</a><br>
+        <a href="https://github.com/MoemenSalem2/php-file-manager/actions">PHP Lint CI</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
----
+<h2>Verified Stack</h2>
 
-## 🌐 Connect With Me
+<p>Every tool listed below is backed by public code and passing checks in the repositories above.</p>
 
-- 🌍 Website: **https://moemensalem.info/**
-- 💼 LinkedIn: **https://www.linkedin.com/in/moemensalem/**
-- 💻 GitHub: You're already here 😄
+<table>
+  <thead>
+    <tr>
+      <th align="left">Domain</th>
+      <th align="left">Languages &amp; Tools</th>
+      <th align="left">Verified In</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Embedded &amp; BLE Security</strong></td>
+      <td><code>C11</code>, <code>ESP-IDF</code>, <code>NimBLE</code>, <code>AES-256-GCM</code>, <code>PBKDF2</code>, <code>NVS</code></td>
+      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/firmware">TouchVault Firmware</a></td>
+    </tr>
+    <tr>
+      <td><strong>Offline Browser &amp; CLI Tooling</strong></td>
+      <td><code>JavaScript</code>, <code>HTML</code>, <code>CSS</code>, <code>Web Serial API</code>, <code>PowerShell</code>, <code>Bash</code></td>
+      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/web">TouchVault Web &amp; Tools</a></td>
+    </tr>
+    <tr>
+      <td><strong>Self-Hosted Web</strong></td>
+      <td><code>PHP</code></td>
+      <td><a href="https://github.com/MoemenSalem2/php-file-manager">php-file-manager</a></td>
+    </tr>
+    <tr>
+      <td><strong>Verification &amp; Delivery</strong></td>
+      <td><code>OpenSSL</code> host unit tests, <code>Node.js</code> test runner, <code>Git</code>, <code>GitHub Actions</code>, <code>GitHub Pages</code></td>
+      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/tests">TouchVault Tests</a> &amp; <a href="https://github.com/MoemenSalem2/php-file-manager/actions">Actions</a></td>
+    </tr>
+  </tbody>
+</table>
 
----
+<h2>Connect</h2>
 
-## 🚀 Featured Projects
-
-- 🔑 [TouchVault-ESP32](https://github.com/MoemenSalem2/TouchVault-ESP32): Standalone ESP32-U BLE HID unlocker, proximity auto-locker, and AES-256-GCM capacitive-touch macro vault.
-- 🎫 University Queue Management System
-- 📡 RFID Attendance Management System
-- 📱 Mission Control OS *(coming soon)*
-- 🔐 Cybersecurity & Networking Labs
-
----
-
-## 🛠️ Technologies
-
-### Languages
-
-- C
-- Python
-- JavaScript
-- TypeScript
-- PHP
-- Java
-- SQL
-
-### Embedded
-
-- ESP-IDF
-- BLE
-
-### Backend
-
-- NestJS
-- FastAPI
-- Express.js
-- Node.js
-
-### Frontend
-
-- React
-- Next.js
-- HTML
-- CSS
-- Tailwind CSS
-
-### Database
-
-- PostgreSQL
-- MySQL
-- Prisma ORM
-
-### DevOps
-
-- Docker
-- Linux
-- Git
-- GitHub Actions
-
-### Cybersecurity
-
-- Wireshark
-- Burp Suite
-- Nmap
-- Metasploit
-- Kali Linux
-- Parrot OS
-
----
-
-## ☕ Support My Work
-
-If you enjoy my projects or they've helped you, consider supporting my work.
-
-⭐ Star my repositories
-
-❤️ Share my projects
-
-🌍 Visit my website:
-https://moemensalem.info/
+<p>More engineering notes and contact links live on <a href="https://moemensalem.info/">moemensalem.info</a>, <a href="https://moemen.rf.gd/blog.php">moemen.rf.gd/blog.php</a>, and <a href="https://www.linkedin.com/in/moemensalem/">LinkedIn</a>.</p>
