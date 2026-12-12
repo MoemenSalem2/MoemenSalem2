@@ -9,21 +9,24 @@
   <a href="https://moemensalem2.github.io/TouchVault-ESP32/web/flasher/">TouchVault Web Flasher</a>
 </p>
 
-<p>I build standalone embedded security tools, offline browser hardware consoles, and lightweight self-hosted utilities with reproducible tests and zero cloud dependencies.</p>
+<p>I build embedded security tools, full-stack IoT/enterprise systems, offline browser hardware consoles, and lightweight self-hosted utilities with reproducible tests and containerized delivery.</p>
 
 <h2>Shipped Projects</h2>
 
 <table>
   <thead>
     <tr>
-      <th align="left">Project</th>
-      <th align="left">What It Solves</th>
-      <th align="left">Live Links</th>
+      <th>Project</th>
+      <th>What It Solves</th>
+      <th>Live Links</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong><a href="https://github.com/MoemenSalem2/TouchVault-ESP32">TouchVault-ESP32</a></strong><br><code>v1.0.0</code> &middot; <code>C11</code> &middot; <code>WebSerial</code></td>
+      <td>
+        <a href="https://github.com/MoemenSalem2/TouchVault-ESP32"><strong>TouchVault-ESP32</strong></a><br>
+        <code>v1.0.0</code> &middot; <code>C11</code> &middot; <code>WebSerial</code>
+      </td>
       <td>Turns a bare ESP32-U into a standalone BLE HID unlocker, phone-proximity auto-locker (Android/iOS IRK bonding + U.FL desk-range tuning), and software AES-256-GCM capacitive-touch macro vault.</td>
       <td>
         <a href="https://github.com/MoemenSalem2/TouchVault-ESP32/releases/tag/v1.0.0">Release v1.0.0</a><br>
@@ -32,7 +35,21 @@
       </td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/MoemenSalem2/php-file-manager">php-file-manager</a></strong><br><code>PHP</code> &middot; <code>MIT</code></td>
+      <td>
+        <a href="https://github.com/MoemenSalem2/rfid-attendance-system"><strong>rfid-attendance-system</strong></a><br>
+        <code>TypeScript</code> &middot; <code>Docker</code> &middot; <code>ESP32</code>
+      </td>
+      <td>End-to-end RFID attendance platform uniting an ESP32 edge terminal, OpenSCAD 3D-printable enclosure, NestJS + Prisma + PostgreSQL REST/WebSocket API, and Next.js + Electron dashboard.</td>
+      <td>
+        <a href="https://github.com/MoemenSalem2/rfid-attendance-system">Repository</a><br>
+        <a href="https://github.com/MoemenSalem2/rfid-attendance-system/actions">CI (116 Tests)</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/MoemenSalem2/php-file-manager"><strong>php-file-manager</strong></a><br>
+        <code>PHP</code> &middot; <code>MIT</code>
+      </td>
       <td>Single-file directory and archive manager built for constrained shared hosting environments with zero database or Composer dependencies.</td>
       <td>
         <a href="https://github.com/MoemenSalem2/php-file-manager">Repository</a><br>
@@ -71,31 +88,31 @@
 <table>
   <thead>
     <tr>
-      <th align="left">Domain</th>
-      <th align="left">Languages &amp; Tools</th>
-      <th align="left">Verified In</th>
+      <th>Domain</th>
+      <th>Languages &amp; Tools</th>
+      <th>Verified In</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Embedded &amp; BLE Security</strong></td>
-      <td><code>C11</code>, <code>ESP-IDF</code>, <code>NimBLE</code>, <code>AES-256-GCM</code>, <code>PBKDF2</code>, <code>NVS</code></td>
-      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/firmware">TouchVault Firmware</a></td>
+      <td><strong>Embedded, BLE &amp; Hardware CAD</strong></td>
+      <td><code>C11</code>, <code>ESP-IDF</code>, <code>NimBLE</code>, <code>Arduino C++</code>, <code>AES-256-GCM</code>, <code>PBKDF2</code>, <code>NVS</code>, <code>OpenSCAD</code></td>
+      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/firmware">TouchVault Firmware</a> &amp; <a href="https://github.com/MoemenSalem2/rfid-attendance-system/blob/main/enclosure.scad">CAD</a></td>
     </tr>
     <tr>
-      <td><strong>Offline Browser &amp; CLI Tooling</strong></td>
-      <td><code>JavaScript</code>, <code>HTML</code>, <code>CSS</code>, <code>Web Serial API</code>, <code>PowerShell</code>, <code>Bash</code></td>
-      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/web">TouchVault Web &amp; Tools</a></td>
+      <td><strong>Full-Stack &amp; Desktop</strong></td>
+      <td><code>TypeScript</code>, <code>NestJS</code>, <code>Next.js</code>, <code>React</code>, <code>Tailwind CSS</code>, <code>Prisma</code>, <code>PostgreSQL</code>, <code>Socket.IO</code>, <code>Electron</code></td>
+      <td><a href="https://github.com/MoemenSalem2/rfid-attendance-system">rfid-attendance-system</a></td>
     </tr>
     <tr>
-      <td><strong>Self-Hosted Web</strong></td>
-      <td><code>PHP</code></td>
-      <td><a href="https://github.com/MoemenSalem2/php-file-manager">php-file-manager</a></td>
+      <td><strong>Offline Browser &amp; Self-Hosted Web</strong></td>
+      <td><code>JavaScript</code>, <code>HTML</code>, <code>CSS</code>, <code>Web Serial API</code>, <code>PHP</code>, <code>PowerShell</code>, <code>Bash</code></td>
+      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/web">TouchVault Web</a> &amp; <a href="https://github.com/MoemenSalem2/php-file-manager">php-file-manager</a></td>
     </tr>
     <tr>
-      <td><strong>Verification &amp; Delivery</strong></td>
-      <td><code>OpenSSL</code> host unit tests, <code>Node.js</code> test runner, <code>Git</code>, <code>GitHub Actions</code>, <code>GitHub Pages</code></td>
-      <td><a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/tests">TouchVault Tests</a> &amp; <a href="https://github.com/MoemenSalem2/php-file-manager/actions">Actions</a></td>
+      <td><strong>Testing, Containers &amp; CI/CD</strong></td>
+      <td><code>Jest</code>, <code>Docker</code>, <code>OpenSSL</code>, <code>Node.js</code>, <code>Git</code>, <code>GitHub Actions</code>, <code>GitHub Pages</code></td>
+      <td><a href="https://github.com/MoemenSalem2/rfid-attendance-system/actions">Attendance CI</a> &amp; <a href="https://github.com/MoemenSalem2/TouchVault-ESP32/tree/main/tests">TouchVault Tests</a></td>
     </tr>
   </tbody>
 </table>
