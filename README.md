@@ -42,6 +42,15 @@
   </tbody>
 </table>
 
+<h2>Live Code Telemetry</h2>
+<p>Updated daily via GitHub Actions (<code>lowlighter/metrics</code>) from public repository source and events.</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./metrics.code.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./metrics.code.light.svg">
+  <img width="100%" alt="Most used languages, lines changed, and recent GitHub activity for MoemenSalem2" src="./metrics.code.light.svg">
+</picture>
+
 <h2>Verified Stack</h2>
 
 <p>Every tool listed below is backed by public code and passing checks in the repositories above.</p>
