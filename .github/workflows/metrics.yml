@@ -9,17 +9,18 @@ permissions:
   contents: write
 
 jobs:
-  metrics-code:
+  metrics-light:
     runs-on: ubuntu-latest
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          filename: metrics.code.svg
+          filename: metrics.code.light.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: MoemenSalem2
           template: classic
           base: ""
+          config_display: columns
           config_timezone: Europe/Warsaw
           config_twemoji: no
           plugin_languages: yes
@@ -28,29 +29,56 @@ jobs:
           plugin_languages_threshold: 0%
           plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage
+          plugin_lines: yes
+          plugin_lines_sections: base, repositories
+          plugin_lines_repositories_limit: 4
           plugin_activity: yes
           plugin_activity_limit: 5
           plugin_activity_days: 30
           plugin_activity_filter: push, ref/create, release
+          extras_css: |
+            svg { color: #1f2328 !important; }
+            h2, h3 { color: #0969da !important; }
+            .field svg { fill: #59636e !important; }
+            .field.language.details small, .activity .details { color: #59636e !important; }
+            .activity .repo { color: #0969da !important; }
+            .activity .code, code, span.code { background-color: rgba(175,184,193,0.25) !important; color: #1f2328 !important; }
+            .activity .field { max-width: 100% !important; }
 
-  metrics-habits:
-    needs: metrics-code
+  metrics-dark:
+    needs: metrics-light
     runs-on: ubuntu-latest
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          filename: metrics.habits.svg
+          filename: metrics.code.dark.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: MoemenSalem2
           template: classic
           base: ""
+          config_display: columns
           config_timezone: Europe/Warsaw
           config_twemoji: no
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_limit: 6
+          plugin_languages_threshold: 0%
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_lines: yes
+          plugin_lines_sections: base, repositories
+          plugin_lines_repositories_limit: 4
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 30
+          plugin_activity_filter: push, ref/create, release
+          extras_css: |
+            svg { color: #e6edf3 !important; }
+            h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e !important; }
+            .field.language.details small, .activity .details { color: #9198a1 !important; }
+            .activity .repo { color: #58a6ff !important; }
+            .activity .code, code, span.code { background-color: rgba(110,118,129,0.28) !important; color: #e6edf3 !important; }
+            .activity .field { max-width: 100% !important; }
+            rect[fill="#555555"], circle[fill="#555555"], path[fill="#555555"] { fill: #9ca3af !important; }
