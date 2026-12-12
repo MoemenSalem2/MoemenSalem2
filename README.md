@@ -42,7 +42,8 @@
       <td>End-to-end RFID attendance platform uniting an ESP32 edge terminal, OpenSCAD 3D-printable enclosure, NestJS + Prisma + PostgreSQL REST/WebSocket API, and Next.js + Electron dashboard.</td>
       <td>
         <a href="https://github.com/MoemenSalem2/rfid-attendance-system">Repository</a><br>
-        <a href="https://github.com/MoemenSalem2/rfid-attendance-system/actions">CI (116 Tests)</a>
+        <a href="https://github.com/MoemenSalem2/rfid-attendance-system/actions">CI (116 Tests)</a><br>
+        <a href="https://moemensalem2.github.io/rfid-attendance-system/">Live Walkthrough</a>
       </td>
     </tr>
     <tr>
