@@ -45,11 +45,24 @@
 <h2>Live Code Telemetry</h2>
 <p>Updated daily via GitHub Actions (<code>lowlighter/metrics</code>) from public repository source and events.</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./metrics.code.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./metrics.code.light.svg">
-  <img width="100%" alt="Most used languages, lines changed, and recent GitHub activity for MoemenSalem2" src="./metrics.code.light.svg">
-</picture>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./metrics.languages.dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./metrics.languages.light.svg">
+        <img width="100%" alt="Most used programming languages across MoemenSalem2 repositories" src="./metrics.languages.light.svg">
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./metrics.pulse.dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./metrics.pulse.light.svg">
+        <img width="100%" alt="Lines of code pushed and recent GitHub activity for MoemenSalem2" src="./metrics.pulse.light.svg">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <h2>Verified Stack</h2>
 
