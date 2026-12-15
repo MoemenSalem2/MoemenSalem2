@@ -49,8 +49,8 @@ h2, h3 { color: #58a6ff !important; }
                             <div class="diff-box added"></div>
                             <div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added">  +104k</span>
-                                <span class="deleted">   -757</span>
+                                <span class="added">  +105k</span>
+                                <span class="deleted"> -1.71k</span>
                             </div>
                             <span> </span>
                         </div>
